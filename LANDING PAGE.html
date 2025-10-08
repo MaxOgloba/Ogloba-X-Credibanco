@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Centro de Soporte - Ogloba</title>
+  <link rel="stylesheet" href="LandCss.css">
+  <script src="https://cdn.botpress.cloud/webchat/v3.3/inject.js" defer></script>
+  <script src="https://files.bpcontent.cloud/2024/11/04/13/20241104134924-0YQ3112T.js" defer></script>
+</head>
+<body>
+  <!-- Navbar -->
+  <nav>
+    <div class="logo">
+      <img src="C:/Users/ReMarkt/Documents/Ogloba x credibanco/unnamed (3).webp" alt="Ogloba Logo">
+    </div>
+    <ul>
+      <li><a href="#manuales" id="nav-manuales">Manuales</a></li>
+      <li><a href="#errores" id="nav-errores">Errores</a></li>
+      <li><a href="#faq" id="nav-faq">FAQ</a></li>
+      <li><a href="#contacto" id="nav-contacto">Contacto</a></li>
+    </ul>
+    <select id="lang" class="lang-select">
+      <option value="es">🇪🇸 Español</option>
+      <option value="en">🇬🇧 English</option>
+    </select>
+  </nav>
+
+  <!-- Hero -->
+  <header>
+    <h1 id="hero-title">Centro de Soporte Ogloba</h1>
+    <p id="hero-text">Accede a guías, manuales y recursos para resolver tus dudas rápidamente.</p>
+  </header>
+
+  <!-- Manuales -->
+  <section id="manuales">
+  <h2 id="manuals-title">📘 Manuales paso a paso</h2>
+  <ul class="manual-list">
+    <li>
+      <span id="manual1-name">Activación de bonos Físicos en lote</span>
+      <a href="#" download>📥 Descargar</a>
+    </li>
+    <li>
+      <span id="manual2-name">Activación de bonos Digitales en lote</span>
+      <a href="#" download>📥 Descargar</a>
+    </li>
+    <li>
+      <span id="manual3-name">Realce de bonos</span>
+      <a href="#" download>📥 Descargar</a>
+    </li>
+    <li>
+      <span id="manual4-name">Forzar Transacción</span>
+      <a href="#" download>📥 Descargar</a>
+    </li>
+    <li>
+      <span id="manual5-name">Reportes</span>
+      <a href="#" download>📥 Descargar</a>
+    </li>
+    <li>
+      <span id="manual6-name">Gestión de la tarjeta</span>
+      <a href="#" download>📥 Descargar</a>
+    </li>
+    <li>
+      <span id="manual7-name">Guía de Instalación</span>
+      <a href="#" download>📥 Descargar</a>
+    </li>
+  </ul>
+</section>
+
+  <!-- Errores -->
+<section id="errores">
+  <h2 id="errors-title">⚠️ Solución de Errores</h2>
+  <ul class="manual-list">
+    <li>
+      <span id="error1-name">Errores Comunes</span>
+      <p id="error1-details">Error 404 / 403 Forbidden
+Request forbidden by administrative rules.
+Se presenta cuando la IP del comercio no está registrada en la whitelist.</p>
+    </li>
+  </ul>
+</section>
+
+<!-- FAQ -->
+<section id="faq">
+  <h2 id="faq-title">❓ Preguntas Frecuentes</h2>
+  <ul class="manual-list">
+    <li>
+      <span id="faq3-q">¿Cómo puedo saber mi GenCode?</span>
+      <span id="faq3-a">En la Configuración de Producto > Productos, luego haz clic en Consultar. Aparecerán todos los productos parametrizados.</span>
+    </li>
+    <li>
+      <span id="faq4-q">¿Puedo cambiar mi contraseña?</span>
+      <span id="faq4-a">Sí, se puede realizar en Permiso > Información de la cuenta.</span>
+    </li>
+    <li>
+      <span id="faq5-q">¿Cómo puedo ver el reporte de transacciones? </span>
+      <p></p>
+      <span id="faq5-a">A través del módulo de Servicio al Cliente > Transacciones, selecciona una fecha y haz clic en Consultar.</span>
+    </li>
+  </ul>
+</section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2 id="contact-title">📩 Contacto</h2>
+    <p style="text-align:center;" id="contact-text">Si necesitas soporte adicional, escríbenos a</p>
+    <p style="text-align:center;" id="contact-text"><strong>crd@ogloba.atlassian.net</strong></p>
+    <p style="text-align:center;" id="contact-text"><strong>team.support@ogloba.com</strong></p>
+    
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Ogloba - Centro de Soporte</p>
+    <p>
+      <a href="#">Política de Privacidad</a> |
+      <a href="#">Términos de Uso</a>
+    </p>
+  </footer>
+
+  <!-- Traducción manual -->
+  <script>
+    const translations = {
+  en: {
+    "hero-title": "Ogloba Support Center",
+    "hero-text": "Access guides, manuals, and resources to resolve your questions quickly.",
+    "manuals-title": "📘 Step-by-step Manuals",
+    "manual1-name": "B2B Sales Order",
+    "manual2-name": "Sales Order (Batch reload)",
+    "manual3-name": "B2B Sales Orders",
+    "errors-title": "⚠️ Error Troubleshooting",
+    "error1-name": "Common Errors",
+    "error1-details": "Error 404 / 403 Forbidden\nRequest forbidden by administrative rules.\nOccurs when the merchant's IP is not registered in the whitelist.",
+    "faq-title": "❓ Frequently Asked Questions",
+    "faq1-q": "How to reset the system?",
+    "faq1-a": "Hold down the power button for 10 seconds.",
+    "faq2-q": "Where to download updates?",
+    "faq2-a": "From Ogloba's portal using your credentials.",
+    "faq3-q": "How can I know my GenCode?",
+    "faq3-a": "Go to Product Configuration > Products, then click on Consult. All configured products will appear.",
+    "faq4-q": "Can I change my password?",
+    "faq4-a": "Yes, you can do it under Permissions > Account Information.",
+    "faq5-q": "How can I see the transaction report?",
+    "faq5-a": "Go to Customer Service module > Transactions, select a date, and click Consult.",
+    "contact-title": "📩 Contact",
+    "contact-text": "If you need additional support, write to <strong>support@ogloba.com</strong>",
+    "nav-manuales": "Manuals",
+    "nav-errores": "Errors",
+    "nav-faq": "FAQ",
+    "nav-contacto": "Contact"
+  },
+  es: {
+    "hero-title": "Centro de Soporte Ogloba",
+    "hero-text": "Accede a guías, manuales y recursos para resolver tus dudas rápidamente.",
+    "manuals-title": "📘 Manuales paso a paso",
+    "manual1-name": "Activación de bonos Físicos en lote",
+    "manual2-name": "Activación de bonos Digitales en lote",
+    "manual3-name": "Pedidos B2B",
+    "errors-title": "⚠️ Solución de Errores",
+    "error1-name": "Errores Comunes",
+    "error1-details": "Error 404 / 403 Forbidden\nRequest forbidden by administrative rules.\nSe presenta cuando la IP del comercio no está registrada en la whitelist.",
+    "faq-title": "❓ Preguntas Frecuentes",
+    "faq1-q": "¿Cómo resetear el sistema?",
+    "faq1-a": "Mantén presionado el botón de encendido por 10 segundos.",
+    "faq2-q": "¿Dónde descargar actualizaciones?",
+    "faq2-a": "Desde el portal de Ogloba con tus credenciales.",
+    "faq3-q": "¿Cómo puedo saber mi GenCode?",
+    "faq3-a": "En la Configuración de Producto > Productos, luego haz clic en Consultar. Aparecerán todos los productos parametrizados.",
+    "faq4-q": "¿Puedo cambiar mi contraseña?",
+    "faq4-a": "Sí, se puede realizar en Permiso > Información de la cuenta.",
+    "faq5-q": "¿Cómo puedo ver el reporte de transacciones?",
+    "faq5-a": "A través del módulo de Servicio al Cliente > Transacciones, selecciona una fecha y haz clic en Consultar.",
+    "contact-title": "📩 Contacto",
+    "contact-text": "Si necesitas soporte adicional, escríbenos a <strong>soporte@ogloba.com</strong>",
+    "nav-manuales": "Manuales",
+    "nav-errores": "Errores",
+    "nav-faq": "FAQ",
+    "nav-contacto": "Contacto"
+  }
+};
+    const manualLinks = {
+      es: {
+        "manual1": "manuales/B2B_Sales_Order_ES.pdf",
+        "manual2": "manuales/Sales_Order_Batch_reload_ES.pdf",
+        "manual3": "manuales/configuracion_ES.pdf",
+        "manual4": "manuales/forzar_transaccion_ES.pdf",
+        "manual5": "manuales/reportes_ES.pdf",
+        "manual6": "manuales/Consultar información de un rango de tarjetas (ES).pdf",
+        "manual7": "manuales/instalacion_ES.pdf"
+      },
+      en: {
+        "manual1": "manuales/B2B_Sales_Order_EN.pdf",
+        "manual2": "manuales/Sales_Order_Batch_reload_EN.pdf",
+        "manual3": "manuales/configuracion_EN.pdf",
+        "manual4": "manuales/forzar_transaccion_EN.pdf",
+        "manual5": "manuales/reportes_EN.pdf",
+        "manual6": "manuales/Card Management manual (EN)pdf",
+        "manual7": "manuales/instalacion_EN.pdf"
+      }
+    };
+
+    document.getElementById("lang").addEventListener("change", (e) => {
+      const lang = e.target.value;
+      const t = translations[lang]; // tu objeto de traducciones
+      const m = manualLinks[lang];
+
+      // Traducción de textos
+      for (const id in t) {
+        const el = document.getElementById(id);
+        if (el) el.innerHTML = t[id];
+      }
+
+      // Actualizar enlaces de todos los manuales automáticamente
+      for (let i = 1; i <= 7; i++) {
+        const link = document.querySelector(`#manual${i}-name + a`);
+        if (link) link.href = m[`manual${i}`];
+      }
+
+      document.documentElement.lang = lang;
+      document.title = lang === "en" ? "Support Center - Ogloba" : "Centro de Soporte - Ogloba";
+    });
+
+    window.addEventListener("DOMContentLoaded", () => {
+      const defaultLang = "es"; // idioma por defecto
+      const m = manualLinks[defaultLang];
+
+      for (let i = 1; i <= 7; i++) {
+        const link = document.querySelector(`#manual${i}-name + a`);
+        if (link) link.href = m[`manual${i}`];
+      }
+    });
+</script>
+
+</body>
+</html>

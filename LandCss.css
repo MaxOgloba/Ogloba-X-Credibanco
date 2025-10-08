@@ -1,0 +1,210 @@
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: #f4f6f9;
+      color: #333;
+    }
+
+    /* Navbar */
+    nav {
+      background: #002b5c;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      flex-wrap: wrap;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    nav .logo img {
+      height: 45px;
+      width: auto;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+      margin: 0;
+      padding: 0;
+      flex-wrap: wrap;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover {
+      color: #ffcc00;
+    }
+
+    .lang-select {
+      background: white;
+      color: #002b5c;
+      border: none;
+      border-radius: 5px;
+      padding: 6px 10px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    /* Hero */
+    header {
+      height: 45vh;
+      background: linear-gradient(rgba(0,43,92,0.8), rgba(0,43,92,0.8)),
+        url("https://images.unsplash.com/photo-1525182008055-f88b95ff7980") no-repeat center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      padding: 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      max-width: 600px;
+    }
+
+    /* Secciones */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    section h2 {
+      text-align: center;
+      margin-bottom: 40px;
+      font-size: 2rem;
+      color: #002b5c;
+    }
+
+    /* Lista de manuales */
+    .manual-list {
+      list-style: none;
+      padding: 0;
+      max-width: 700px;
+      margin: auto;
+    }
+
+    .manual-list li {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+      margin: 15px 0;
+      padding: 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      transition: transform 0.3s;
+      flex-wrap: wrap;
+    }
+
+    .manual-list li:hover {
+      transform: translateY(-4px);
+    }
+
+    .manual-list span {
+      flex: 1;
+      min-width: 200px;
+      margin-bottom: 10px;
+    }
+
+    .manual-list a {
+      text-decoration: none;
+      color: #fff;
+      background: #0056b3;
+      padding: 10px 18px;
+      border-radius: 6px;
+      transition: background 0.3s;
+      white-space: nowrap;
+    }
+
+    .manual-list a:hover {
+      background: #ffcc00;
+      color: #002b5c;
+    }
+
+    /* Footer */
+    footer {
+      background: #002b5c;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+
+    footer a {
+      color: #ffcc00;
+      text-decoration: none;
+      margin: 0 10px;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      nav {
+        padding: 10px 20px;
+      }
+
+      nav ul {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        width: 100%;
+        padding-top: 10px;
+      }
+
+      header {
+        height: 40vh;
+        padding: 40px 20px;
+      }
+
+      header h1 {
+        font-size: 1.8rem;
+      }
+
+      header p {
+        font-size: 1rem;
+      }
+
+      section h2 {
+        font-size: 1.6rem;
+      }
+
+      .manual-list li {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .manual-list a {
+        width: 100%;
+        text-align: center;
+        margin-top: 10px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      header h1 {
+        font-size: 1.5rem;
+      }
+
+      nav .logo img {
+        height: 35px;
+      }
+    }
